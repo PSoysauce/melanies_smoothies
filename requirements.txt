@@ -1,25 +1,3 @@
-definition_version: 2
-entities:
-  streamlit_app:
-    type: streamlit
-    meta:
-      use_mixins:
-        - streamlit_shared
-    identifier:
-      name: Z9_BRKO4XMTIIUSM
-      database: SMOOTHIES
-      schema: PUBLIC
-mixins:
-  streamlit_shared:
-    artifacts:
-      - pyproject.toml
-      - customize_your_smoothie.py
-      - .streamlit/config.toml
-    title: Customize Your Smoothies
-    query_warehouse: COMPUTE_WH
-    compute_pool: SYSTEM_COMPUTE_POOL_CPU
-    grants:
-      - privilege: USAGE
-        role: ACCOUNTADMIN
-        with_grant_option: true
-    main_file: customize_your_smoothie.py
+# requirements.txt
+snowflake-snowpark-python
+streamlit
