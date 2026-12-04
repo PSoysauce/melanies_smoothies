@@ -4,7 +4,7 @@ import os
 from snowflake.snowpark.functions import col
 
 cnx = st.connection("snowflake")
-session = cnx,session()
+session = cnx.session()
 
 # Write directly to the app
 st.title(f":cup_with_straw: Customize Your Smoothie :cup_with_straw:")
